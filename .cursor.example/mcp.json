@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kubernetes-troubleshooting": {
+      "command": "go",
+      "args": ["run", "."],
+      "env": {
+        "KUBECONFIG": "C:\\Users\\PC\\.kube\\config"
+      }
+    }
+  }
+}
